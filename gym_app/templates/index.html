@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Active Members</h2>
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Plan</th>
+        <th>Joined</th>
+        <th>Action</th>
+    </tr>
+    {% for member in members %}
+    <tr>
+        <td>{{ member.name }}</td>
+        <td>{{ member.email }}</td>
+        <td>{{ member.plan }}</td>
+        <td>{{ member.date_joined.strftime('%Y-%m-%d') }}</td>
+        <td><a href="/delete/{{ member.id }}" class="btn-delete">Remove</a></td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; }
+.container { width: 80%; margin: auto; overflow: hidden; }
+nav { background: #333; color: #fff; padding: 10px 0; }
+nav h1 { float: left; margin-left: 20px; }
+nav ul { float: right; list-style: none; margin-top: 15px; }
+nav li { display: inline; margin-left: 20px; }
+nav a { color: #fff; text-decoration: none; }
+.content { background: #fff; padding: 20px; margin-top: 20px; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+.btn-delete { color: red; text-decoration: none; font-weight: bold; }
+.form-container { max-width: 400px; margin: 50px auto; text-align: center; }
+input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; }
+button { width: 100%; padding: 10px; background: #333; color: white; border: none; cursor: pointer; }
+button:hover { background: #555; }
